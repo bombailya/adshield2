@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+
+# Large local caches / raw datasets (downloaded or cached automatically)
+data/raw/
+models/minilm/
+
+# Python cache & tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.part
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
