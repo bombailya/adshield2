@@ -18,7 +18,6 @@ import streamlit as st
 from src.analyzer import analyze_ad, analyze_batch_df, analyze_job_ad, analyze_url_only, load_bundle
 
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-st.set_page_config(page_title="AdShield KZ", page_icon="🛡️", layout="wide")
 
 
 @st.cache_resource(show_spinner="Загрузка локальных моделей и MiniLM (оффлайн)...")
@@ -366,6 +365,7 @@ def tab_batch_and_metrics():
 
 
 def main():
+    st.set_page_config(page_title="AdShield KZ", page_icon="🛡️", layout="wide")
     st.title("🛡️ AdShield KZ")
     st.caption("Детектор мошеннической онлайн-рекламы: Instagram • TikTok • YouTube • Google Ads • Telegram • Вакансии")
     t1, t2, t3, t4 = st.tabs([

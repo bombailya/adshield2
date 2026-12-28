@@ -14,3 +14,9 @@ def test_default_scam_preset_runs():
     app.button[0].click().run()
     assert not app.exception
     assert len(app.metric) >= 3
+
+
+def test_streamlit_cloud_entrypoint_loads():
+    app = AppTest.from_file("../streamlit_app.py", default_timeout=90).run()
+    assert not app.exception
+    assert len(app.tabs) == 4
